@@ -1,18 +1,20 @@
 <div align="center">
 
+<img src="./file_000000007dc08210980484b44fac6fa2.png" width="220" alt="Winmop Logo">
+
 # WINMOP
 
 ### Desktop Computing Platform for Android
 
 **Classic Identity. Modern Engineering.**
 
-A unified workspace for desktop tools, application runtimes,  
-system utilities, and visual customization.
+*One APK. An entire desktop ecosystem.*
 
 ![Status](https://img.shields.io/badge/STATUS-ACTIVE_DEVELOPMENT-2EA043?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/PLATFORM-ANDROID-3DDC84?style=for-the-badge)
-![Package](https://img.shields.io/badge/DISTRIBUTION-SINGLE_APK-24292F?style=for-the-badge)
-![Project](https://img.shields.io/badge/PROJECT-WINMOP-6E7781?style=for-the-badge)
+![Architecture](https://img.shields.io/badge/ARCHITECTURE-MODULAR-555555?style=for-the-badge)
+![Package](https://img.shields.io/badge/DISTRIBUTION-SINGLE_APK-222222?style=for-the-badge)
+![Developer](https://img.shields.io/badge/DEVELOPER-MOPS-9CA3AF?style=for-the-badge)
 
 **Windows 7 × Android × Linux**
 
@@ -24,55 +26,60 @@ system utilities, and visual customization.
 
 <a id="english"></a>
 
+# English
+
 ## 01 / Project Overview
 
-**Winmop** is an independent desktop computing platform developed for Android devices. It brings a classic desktop experience and a collection of specialized software tools into one integrated application.
+**Winmop** is an independent desktop computing platform built for Android devices. It brings a classic desktop experience, application runtimes, system utilities, and workspace customization into one integrated application.
 
-Winmop draws its visual identity from Windows 7, its approach to system utilities from Linux, and its interaction model from Android.
+Winmop draws its visual identity from Windows 7, its approach to system tools from Linux, and its interaction model from Android.
 
-The project is built around a simple idea: a smartphone should be able to offer more than a collection of mobile apps. It should also provide a workspace where users can manage files, run compatible desktop applications, customize their environment, and work with local tools.
+More than an EXE launcher, Winmop is designed as a modular workspace where users can manage files, run compatible desktop applications, access local utilities, and personalize their environment.
 
-Winmop is under active development. The feature descriptions below define the project's planned scope; individual modules will become available as development progresses.
+The project is under active development by **MOPS**. The modules and capabilities described below represent the planned platform and may change as development progresses.
 
 ## 02 / Platform Profile
 
 | Property | Specification |
-|---|---|
+|:---|:---|
 | Project name | Winmop |
-| Project category | Desktop computing platform |
 | Project lead | MOPS |
+| Category | Desktop computing platform |
 | Target platform | Android |
-| Distribution format | Single APK |
-| Interface direction | Windows 7-inspired desktop |
+| Distribution | Single APK |
+| Architecture | Modular |
+| Interface | Windows 7-inspired desktop |
 | System tooling | Linux-inspired utilities |
-| Application compatibility | Supported Windows EXE applications |
-| Development status | Active development |
+| Application runtime | Windows EXE compatibility |
+| Development stage | Active development |
 | Public release | Pending |
 
 <a id="tool-suite"></a>
 
 ## 03 / Integrated Tool Suite
 
-Winmop is designed as a modular workspace. Each tool has a distinct role while sharing a common interface, configuration system, and application library.
+Winmop is organized around dedicated modules that share a common workspace, configuration system, and application library.
 
-| Module | Role |
-|---|---|
+| Module | Responsibility |
+|:---|:---|
 | **Winmop Core** | Shared services and workspace coordination |
 | **Winmop Shell** | Desktop interface and window management |
 | **Winmop Runtime** | Windows application compatibility |
 | **Winmop Explorer** | File and folder management |
 | **Winmop Terminal** | Local command-line workspace |
-| **Winmop Control** | Centralized system and runtime settings |
+| **Winmop Control** | Centralized system configuration |
 | **Winmop Monitor** | Resource usage and application activity |
 | **Winmop Studio** | Themes, icons, and workspace layouts |
 | **Winmop Launcher** | Application library and launch profiles |
 | **Winmop Settings** | User preferences and configuration |
 
+---
+
+## 04 / Module Specifications
+
 ### Winmop Core
 
 The central coordination layer of the platform.
-
-The Core is intended to provide shared services for the desktop shell and integrated tools.
 
 **Planned responsibilities**
 
@@ -87,7 +94,7 @@ The Core is intended to provide shared services for the desktop shell and integr
 
 ### Winmop Shell
 
-A desktop environment inspired by the visual language of Windows 7, adapted for touchscreens.
+A classic desktop environment adapted for modern touchscreens.
 
 **Planned capabilities**
 
@@ -98,15 +105,13 @@ A desktop environment inspired by the visual language of Windows 7, adapted for 
 - Application switching
 - Window focus and stacking
 - Notification area
-- Aero-inspired transparency and glass effects
+- Aero-inspired glass effects
 - Touch-friendly context menus
 - On-screen navigation controls
 
 ### Winmop Runtime
 
 A dedicated compatibility environment for supported Windows applications.
-
-The Runtime is one component of the wider Winmop toolkit. It is designed to give users more control over how compatible EXE applications are configured and launched.
 
 **Planned capabilities**
 
@@ -120,7 +125,7 @@ The Runtime is one component of the wider Winmop toolkit. It is designed to give
 - Runtime logs
 - Compatibility diagnostics
 
-**Compatibility notice:** Winmop does not guarantee that every Windows application will run. Compatibility depends on the application, device architecture, and available runtime.
+> **Compatibility notice:** Windows application support depends on the application, device architecture, and available runtime. Universal EXE compatibility is not guaranteed.
 
 ### Winmop Explorer
 
@@ -136,7 +141,7 @@ A file management workspace integrated into the desktop environment.
 - Supported file previews
 - Open-with actions
 - Desktop shortcuts
-- Access to storage permitted by Android
+- Android storage integration
 
 ### Winmop Terminal
 
@@ -146,10 +151,10 @@ A local command-line workspace for supported utilities.
 
 - Interactive terminal sessions
 - Command history
+- Session management
 - Configurable terminal appearance
 - Adjustable text size
 - Local utility integration
-- Session management
 - Copy and paste support
 
 ### Winmop Control
@@ -195,7 +200,7 @@ A customization environment for creating a personal desktop identity.
 
 ### Winmop Launcher
 
-A unified application library for the workspace.
+A unified application management center.
 
 **Planned capabilities**
 
@@ -204,7 +209,7 @@ A unified application library for the workspace.
 - Favorites
 - Recently opened applications
 - Application grouping
-- Integration with supported runtimes
+- Runtime integration
 
 ### Winmop Settings
 
@@ -220,11 +225,11 @@ A dedicated interface for user preferences.
 
 ---
 
-## 04 / Desktop Experience
+## 05 / Desktop Experience
 
 Winmop aims to preserve the familiar feel of classic desktop computing while adapting it to mobile hardware.
 
-### Visual identity
+### Visual Identity
 
 - Windows 7-inspired desktop aesthetics
 - Glass-style window surfaces
@@ -232,8 +237,9 @@ Winmop aims to preserve the familiar feel of classic desktop computing while ada
 - Consistent system iconography
 - Smooth interface transitions
 - Customizable visual themes
+- Metallic interface accents
 
-### Mobile interaction
+### Mobile Interaction
 
 - Touch-first navigation
 - Adaptive layouts
@@ -242,7 +248,7 @@ Winmop aims to preserve the familiar feel of classic desktop computing while ada
 - Compact menus for smaller displays
 - Support for different screen sizes
 
-### Workspace management
+### Workspace Management
 
 - Application switching
 - Window positioning
@@ -253,7 +259,7 @@ Winmop aims to preserve the familiar feel of classic desktop computing while ada
 
 ---
 
-## 05 / Proposed System Architecture
+## 06 / Proposed System Architecture
 
 ```text
 ┌──────────────────────────────────────────────┐
@@ -261,36 +267,34 @@ Winmop aims to preserve the familiar feel of classic desktop computing while ada
 │          Desktop · Taskbar · Windows         │
 ├──────────────────────────────────────────────┤
 │                  TOOL SUITE                  │
-│  Explorer · Terminal · Control · Monitor    │
-│           Studio · Launcher · Settings      │
+│  Explorer · Terminal · Control · Monitor     │
+│           Studio · Launcher · Settings       │
 ├──────────────────────────────────────────────┤
 │              APPLICATION RUNTIME             │
 │       Compatibility · Profiles · Logs        │
 ├──────────────────────────────────────────────┤
-│                 WINMOP CORE                 │
+│                 WINMOP CORE                  │
 │      Services · Sessions · Configuration     │
 ├──────────────────────────────────────────────┤
 │               ANDROID PLATFORM               │
 └──────────────────────────────────────────────┘
 ```
 
-This diagram represents the proposed architecture. Module boundaries and implementation details may change during development.
+*Proposed architecture. Module boundaries and implementation details may change during development.*
 
-## 06 / Design Principles
+## 07 / Design Principles
 
 | Principle | Direction |
-|---|---|
-| Identity | A recognizable classic desktop aesthetic |
-| Modularity | Dedicated tools with shared services |
-| Usability | Desktop workflows adapted for touch |
-| Performance | Efficient use of mobile resources |
-| Customization | User-controlled workspace appearance |
-| Compatibility | Clear application-specific runtime settings |
-| Distribution | One installable APK |
+|:---|:---|
+| **Identity** | Recognizable classic desktop aesthetics |
+| **Modularity** | Dedicated tools with shared services |
+| **Usability** | Desktop workflows adapted for touch |
+| **Performance** | Efficient use of mobile resources |
+| **Customization** | User-controlled workspace appearance |
+| **Compatibility** | Application-specific runtime settings |
+| **Distribution** | One installable APK |
 
-## 07 / Design Language
-
-Winmop combines the visual character of classic Windows with a consistent interface system.
+## 08 / Visual Design Language
 
 - **Glass surfaces:** Layered panels and restrained transparency.
 - **Window chrome:** Familiar title bars, borders, and window controls.
@@ -303,9 +307,7 @@ Winmop combines the visual character of classic Windows with a consistent interf
 
 <a id="roadmap"></a>
 
-## 08 / Development Roadmap
-
-The roadmap describes planned development milestones. Checkboxes track project progress as implementation advances.
+## 09 / Development Roadmap
 
 ### Phase 01 — Project Foundation
 
@@ -365,21 +367,19 @@ The roadmap describes planned development milestones. Checkboxes track project p
 
 ---
 
-<a id="release-status"></a>
-
-## 09 / Release Status
+## 10 / Release Status
 
 ```yaml
 project: Winmop
 developer: MOPS
 status: active-development
 platform: Android
-distribution: single-apk
 architecture: modular
+distribution: single-apk
 public_release: pending
 ```
 
-### Planned package
+### Planned Package
 
 ```text
 Winmop-v0.1.0.apk
@@ -387,16 +387,16 @@ Winmop-v0.1.0.apk
 
 Winmop is designed for distribution as a single APK. A public build is not yet available.
 
-## 10 / Release Channels
+## 11 / Release Channels
 
 | Channel | Purpose | Status |
-|---|---|---|
+|:---|:---|:---|
 | Development | Internal implementation and integration | Active |
 | Alpha | Early feature and device testing | Planned |
 | Beta | Broader compatibility and stability testing | Planned |
 | Stable | General-purpose release | Planned |
 
-## 11 / Compatibility
+## 12 / Compatibility
 
 Winmop targets Android smartphones and tablets.
 
@@ -404,7 +404,7 @@ Device support will be evaluated during development. Available features may vary
 
 Windows application compatibility is evaluated per application. Support for one EXE file does not imply support for all Windows software.
 
-## 12 / Project Direction
+## 13 / Project Direction
 
 Winmop is developed around four priorities:
 
@@ -413,7 +413,7 @@ Winmop is developed around four priorities:
 3. **A distinct identity** — Revisit classic desktop design without simply copying it.
 4. **Mobile usability** — Adapt desktop workflows to the realities of a touchscreen.
 
-## 13 / Project Lead
+## 14 / Project Lead
 
 **MOPS**  
 Founder & Lead Developer
@@ -424,9 +424,11 @@ Project focus: software development, desktop interface design, application runti
 
 <a id="persian"></a>
 
-## ۱۴ / معرفی فارسی
+# فارسی
 
 <div dir="rtl">
+
+## ۱۵ / معرفی پروژه
 
 **وین‌موپ (Winmop)** یک پلتفرم مستقل برای ارائه تجربه دسکتاپ و مجموعه‌ای از ابزارهای نرم‌افزاری روی اندروید است.
 
@@ -434,12 +436,14 @@ Project focus: software development, desktop interface design, application runti
 
 هدف وین‌موپ این است که مدیریت فایل، اجرای برنامه‌های سازگار، ابزارهای محلی و شخصی‌سازی محیط دسکتاپ را در یک فضای یکپارچه کنار هم قرار دهد.
 
-پروژه ساخته شده و در حال توسعه فعال است. قابلیت‌های این سند، دامنه برنامه‌ریزی‌شده پروژه را نشان می‌دهند و با پیشرفت توسعه در دسترس قرار خواهند گرفت.
+وین‌موپ فقط یک اجراکننده EXE نیست؛ بلکه یک پلتفرم ماژولار برای تجربه ابزارهای دسکتاپ روی گوشی است.
 
-## ۱۵ / مشخصات پلتفرم
+پروژه توسط **MOPS** در حال توسعه فعال است. قابلیت‌های معرفی‌شده در این سند، دامنه برنامه‌ریزی‌شده پروژه را نشان می‌دهند.
+
+## ۱۶ / مشخصات پلتفرم
 
 | مشخصات | توضیحات |
-|---|---|
+|:---|:---|
 | نام پروژه | Winmop |
 | توسعه‌دهنده | MOPS |
 | نوع پروژه | پلتفرم پردازش دسکتاپ |
@@ -447,13 +451,14 @@ Project focus: software development, desktop interface design, application runti
 | فرمت انتشار | یک فایل APK |
 | طراحی رابط | الهام‌گرفته از ویندوز ۷ |
 | ساختار | ماژولار |
+| ابزارهای سیستمی | الهام‌گرفته از لینوکس |
 | وضعیت | در حال توسعه فعال |
 | انتشار عمومی | در انتظار انتشار |
 
-## ۱۶ / مجموعه ابزارهای وین‌موپ
+## ۱۷ / مجموعه ابزارهای وین‌موپ
 
 | ابزار | عملکرد |
-|---|---|
+|:---|:---|
 | Winmop Core | هسته مرکزی و سرویس‌های مشترک |
 | Winmop Shell | محیط دسکتاپ و مدیریت پنجره‌ها |
 | Winmop Runtime | اجرای برنامه‌های EXE سازگار |
@@ -465,7 +470,7 @@ Project focus: software development, desktop interface design, application runti
 | Winmop Launcher | کتابخانه و مدیریت اجرای برنامه‌ها |
 | Winmop Settings | تنظیمات و ترجیحات کاربر |
 
-## ۱۷ / تجربه دسکتاپ
+## ۱۸ / تجربه دسکتاپ
 
 ### رابط کاربری
 
@@ -502,7 +507,7 @@ Winmop Runtime برای اجرای برنامه‌های ویندوزی سازگ
 - پنل تنظیمات مرکزی
 - شخصی‌سازی محیط دسکتاپ
 
-## ۱۸ / فلسفه طراحی
+## ۱۹ / فلسفه طراحی
 
 - **هویت کلاسیک:** حفظ حس آشنای دسکتاپ‌های قدیمی.
 - **ساختار ماژولار:** ابزارهای مستقل در یک محیط مشترک.
@@ -511,7 +516,7 @@ Winmop Runtime برای اجرای برنامه‌های ویندوزی سازگ
 - **شخصی‌سازی:** کنترل ظاهر و چیدمان توسط کاربر.
 - **انتشار یکپارچه:** ارائه مجموعه ابزارها در یک APK.
 
-## ۱۹ / مسیر توسعه
+## ۲۰ / مسیر توسعه
 
 - توسعه هسته مرکزی و سرویس‌های مشترک
 - ساخت دسکتاپ، منوی استارت و نوار وظیفه
@@ -523,7 +528,7 @@ Winmop Runtime برای اجرای برنامه‌های ویندوزی سازگ
 - ساخت و انتشار نسخه آلفا
 - آزمایش نسخه بتا و آماده‌سازی نسخه پایدار
 
-## ۲۰ / وضعیت انتشار
+## ۲۱ / وضعیت انتشار
 
 پروژه در حال توسعه فعال است. خروجی عمومی هنوز منتشر نشده و نام پیشنهادی اولین بسته به شکل زیر است:
 
@@ -537,11 +542,11 @@ Winmop-v0.1.0.apk
 
 ---
 
-## 21 / Project Notice
+## 22 / Project Notice
 
-Winmop is an independent software project. It is not affiliated with or endorsed by Microsoft, Google, or the Linux Foundation.
+Winmop is an independent software project.
 
-All referenced trademarks belong to their respective owners.
+It is not affiliated with or endorsed by Microsoft, Google, or the Linux Foundation. All referenced trademarks belong to their respective owners.
 
 Feature availability, architecture, and release plans may change during development.
 
@@ -549,13 +554,15 @@ Feature availability, architecture, and release plans may change during developm
 
 <div align="center">
 
+<img src="./file_000000007dc08210980484b44fac6fa2.png" width="100" alt="Winmop">
+
 # WINMOP
 
 **Classic Soul. Modern Core.**
 
-*One APK. An entire desktop workspace.*
+*Beyond the Mobile Desktop.*
 
-Developed by **MOPS**
+**Designed and Developed by MOPS**
 
 © 2026 Winmop Project
 
